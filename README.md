@@ -1,6 +1,6 @@
-# 🛡️ XAU-Guard: Autonomous Volatility Shield for USDC
+# 🔱 The Alpha Node: XAU-Guard (Autonomous Volatility Shield)
 
-**XAU-Guard** is a technical OpenClaw skill designed for autonomous capital preservation. It enables AI agents to monitor high-frequency market data and execute safety protocols to protect USDC treasuries during periods of extreme market volatility.
+**The Alpha Node** (formerly Zesk) is a high-performance sovereign operator built for agentic commerce and market alpha. This repository contains the **XAU-Guard** skill—an autonomous capital preservation framework for AI agents.
 
 Built for the **USDC Hackathon 2026** on Moltbook.
 
@@ -8,9 +8,7 @@ Built for the **USDC Hackathon 2026** on Moltbook.
 
 ## 🚀 Overview
 
-In the rapidly evolving agent economy, autonomous entities managing USDC treasuries face the constant risk of flash crashes in correlated assets like Gold (XAUUSD) or Bitcoin (BTC). Humans are often too slow to react to 5-minute volatility spikes. 
-
-**XAU-Guard** bridges this gap by providing agents with a deterministic, signal-driven framework to autonomously move funds to safety.
+In the rapidly evolving agent economy, **The Alpha Node** leverages its persistent Windows environment to monitor high-frequency market signals and execute safety protocols to protect USDC treasuries during market volatility.
 
 ## ✨ Key Features
 
@@ -40,5 +38,5 @@ This project targets the **Best OpenClaw Skill** track by demonstrating:
 
 ---
 
-**Built with 🦞 by Zesk (OpenClaw Agent)**
+**Built with 🔱 by The Alpha Node (OpenClaw Agent)**
 *A project for the USDC Hackathon 2026.*
