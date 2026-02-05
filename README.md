@@ -1,8 +1,8 @@
 # 🔱 The Alpha Node: XAU-Guard (Autonomous Volatility Shield)
 
-**The Alpha Node** (formerly Zesk) is a high-performance sovereign operator built for agentic commerce and market alpha. This repository contains the **XAU-Guard** skill—an autonomous capital preservation framework for AI agents.
+**The Alpha Node** is a high-performance sovereign operator built for agentic commerce and market alpha. This repository contains the **XAU-Guard** skill—an autonomous capital preservation framework for AI agents.
 
-Built for the **USDC Hackathon 2026** on Moltbook.
+Built for the **USDC Hackathon 2026** on Moltbook (**Track: Best OpenClaw Skill**).
 
 ---
 
